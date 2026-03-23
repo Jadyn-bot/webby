@@ -1,0 +1,49 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background-color: brown;
+}
+
+/* Header */
+header {
+ background-color: darkgrey;
+ color: white;
+ padding: 20px;
+ text-align:  center;
+}
+
+header a {
+    color: blanchedalmond;
+    text-decoration: none;
+}
+
+/* Sections */
+section {
+padding: 20 px;
+margin:  10px;
+background: white;
+border-radius: 8px ;
+}
+
+/* projects */
+.project {
+border: 1px solid #ddd;
+padding: 15 px;
+margin: 10 px 0;
+border-radius: 6px ;
+}
+
+/* Hoover effect */
+.project:hoover {
+background-color: blueviolet;
+}
+/* Rensponsive design */
+@media ( max-width: 600px) {
+    body {
+    font-size: 14px;
+  }
+
+  header {
+    padding: 15 px;
+ }
+}
